@@ -5,8 +5,6 @@ Start off by cloning this repo to your local machine (do this wherever you would
 Then navigate to the root directory of the repo:
 `cd somisana-croco`
 
-## Create a new conda environment
-
 The easiest way to include the python functions in your own scripts would be to create a new conda environment called 'somisana\_croco' with all the required dependencies already built in. This can be done using the `environment.yml` file in the root directory of the repo (this will ensure that all the required dependencies are added in one step):
 ```sh
 mamba env create -f environment.yml
