@@ -14,9 +14,9 @@ This allows for a convenient user experience when manipulating/visualizing/plott
 
 ```sh
 python cli.py regrid_tier1 --fname /path/to/input/croco/file.nc \
-                           --grdname /path/to/input/croco/grid.nc \ # Not required
+                           --grdname /path/to/input/croco/grid.nc \ # Not required if grid variables are in fname
                            --dir_out /path/to/save/directory/ \
-                           --ref_date "YYY-MM-DD HH:MM:SS" \ # Not required
+                           --Yorig YYYY \ # Not required (default will be 2000)
                            --doi_link "12.34567/SOMISANA.89101112" # Not required
 
 ```
@@ -30,7 +30,7 @@ It also interpolates the croco variables at the user defined depths. If not dept
 python cli.py regrid_tier2 --fname /path/to/input/croco/file.nc \
                            --grdname /path/to/input/croco/grid.nc \ # Not required
                            --dir_out /path/to/save/directory/ \
-                           --ref_date "YYY-MM-DD HH:MM:SS" \ # Not required
+                           --Yorig YYYY \ # Not required (default will be 2000)
                            --doi_link "12.34567/SOMISANA.89101112" \ # Not required
                            --depths 0,-5,-10,-100 # Not required 
 ```
@@ -42,7 +42,7 @@ Regridding tier 3 takes the output of regrid tier 2 and interpolates the curvili
 python cli.py regrid_tier3 --fname /path/to/input/croco/regrid_tier_2_file.nc \
                            --grdname /path/to/input/croco/grid.nc \ # Not required
                            --dir_out /path/to/save/directory/ \
-                           --ref_date "YYY-MM-DD HH:MM:SS" \ # Not required
+                           --Yorig YYYY \ # Not required (default will be 2000)
                            --doi_link "12.34567/SOMISANA.89101112" \ # Not required
                            --spacing 0.1 # Not required
 ```
